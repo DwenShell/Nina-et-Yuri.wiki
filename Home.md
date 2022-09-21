@@ -1,3 +1,28 @@
 ![0vgPGg](https://user-images.githubusercontent.com/114059469/191509994-f5bf8c88-c117-421b-86d9-55fd75b7ac03.png)
-Welcome to the Nina-et-Yuri wiki!
+# Une courte présentation
 
+Bienvenue sur le Wiki de Nina & Yuri.
+
+Ce projet à été réaliser dans le cadre de la Emotional Game Jam de 2022. Tout le code de la version actuelle (21/09/22) proviens donc de cette version. Il as été réaliser sur la version 4.27 du moteur Unreal Engine. 
+
+Le principe de fonctionnement du jeu est le switch entre 2 mode d'affichage, un mode 2D et un mode 3D accompagné d'une modification des hitbox et des rendu de caméra (perspective vers isométrique).
+
+Le développement du jeu se fait en blueprint sans intégration de code en C pour le moment. 
+
+
+***
+
+
+Pour introduire le travail sur le projet, la première problématique c'est posé sur le changement de caméra entre les 2 modes d'affichage. 
+Ex ci-dessous :
+
+En 2D
+![ny_2D](https://user-images.githubusercontent.com/114059469/191619607-fe846042-73ab-4073-b8f1-478cf66c0ede.png)
+En 3D
+![ny_3D](https://user-images.githubusercontent.com/114059469/191619643-f8f51dac-5199-43ea-98ce-a3b8efb9b7b0.png)
+
+Pour ce faire, le programme ce contente de vérifier la rotation du player pour savoir si celui-ci est dans l'angle 2D ou non. 
+
+## Animation du player
+
+Le personnage et son animation Frame-by-Frame repose sur l'utilisation d'un Flipbook permettant ainsi de switcher les différentes frames rapidement durant le jeu. 
