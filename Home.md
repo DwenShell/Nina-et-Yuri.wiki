@@ -26,3 +26,5 @@ Pour ce faire, le programme ce contente de vérifier la rotation du player pour 
 ## Animation du player
 
 Le personnage et son animation Frame-by-Frame repose sur l'utilisation d'un Flipbook permettant ainsi de switcher les différentes frames rapidement durant le jeu. 
+
+![nyan-cat-gif-1](https://user-images.githubusercontent.com/114059469/191768738-eaf0c37a-6d86-41e5-bf3d-edd4749dccb6.gif)
