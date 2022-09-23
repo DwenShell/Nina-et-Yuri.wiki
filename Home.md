@@ -1,4 +1,8 @@
 ![0vgPGg](https://user-images.githubusercontent.com/114059469/191509994-f5bf8c88-c117-421b-86d9-55fd75b7ac03.png)
+
+![Pres Nina Yuri Portefolio](https://user-images.githubusercontent.com/114059469/191930265-32b12a1c-e7ff-4f4b-8aab-13ac1c99aadc.png)
+
+
 # Une courte présentation
 
 Bienvenue sur le Wiki de Nina & Yuri.
