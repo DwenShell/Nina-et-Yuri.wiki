@@ -1,4 +1,4 @@
-![0vgPGg](https://user-images.githubusercontent.com/114059469/191509994-f5bf8c88-c117-421b-86d9-55fd75b7ac03.png) Test test
+![0vgPGg](https://user-images.githubusercontent.com/114059469/191509994-f5bf8c88-c117-421b-86d9-55fd75b7ac03.png)
 # Une courte présentation
 
 Bienvenue sur le Wiki de Nina & Yuri.
