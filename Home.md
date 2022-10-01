@@ -11,7 +11,7 @@ Ce projet à été réaliser dans le cadre de la Emotional Game Jam de 2022. Tou
 
 Le principe de fonctionnement du jeu est le switch entre 2 mode d'affichage, un mode 2D et un mode 3D accompagné d'une modification des hitbox et des rendu de caméra (perspective vers isométrique).
 
-Le développement du jeu se fait en blueprint sans intégration de code en C pour le moment. 
+Le développement du jeu se fait en blueprint sans intégration de code C pour le moment. 
 
 
 ***
@@ -30,6 +30,10 @@ Pour ce faire, le programme ce contente de vérifier la rotation du player pour 
 ## Animation du player
 
 Le personnage et son animation Frame-by-Frame repose sur l'utilisation d'un Flipbook permettant ainsi de switcher les différentes frames rapidement durant le jeu. 
+
+Voici un exemple du fonctionnement des changements de frames dans le jeu : 
+
+
 
 
 ![Nina-yurt-logo](https://user-images.githubusercontent.com/114059469/191770502-a639f804-4dfb-44e5-ad64-76481762e678.png)
