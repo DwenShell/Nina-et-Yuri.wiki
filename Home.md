@@ -3,7 +3,7 @@
 ![Pres Nina Yuri Portefolio](https://user-images.githubusercontent.com/114059469/191930265-32b12a1c-e7ff-4f4b-8aab-13ac1c99aadc.png)
 
 
-## Une courte présentation
+# Une courte présentation
 
 Bienvenue sur le Wiki de Nina & Yuri.
 
@@ -17,8 +17,8 @@ EDIT du 29/09/22 : Le projet à reçus le tremplin du concours de la Gamecup et 
 
 
 ***
-## Mécanique de base
-# Changement de caméra
+# Mécanique de base
+## Changement de caméra
 
 Pour introduire le travail sur le projet, la première problématique c'est posé sur le changement de caméra entre les 2 modes d'affichage. 
 Ex ci-dessous :
@@ -30,11 +30,11 @@ En 3D
 
 Pour ce faire, le programme vérifie lorsque il y a une rotation si le player rentre dans un angle de 10° correspondant à un angle de vue en 2 dimensions. Lorsque cette condition est vrai un changement de caméra entre celle attaché au player et celle fixe en vue orthographique est opéré. 
 
-# Changement des Hitbox
+## Changement des Hitbox
 
 Lorsque la condition "Personnage en 2D" est vrai, un changement sur les hitbox est différentes plateforme est opéré, celles-ci vois la valeur Box Extent augmenté de manière drastique afin de permettre au personnage de ce mouvoir dessus même si la plateforme en question n'es pas sur le même plan que le joueur. 
 
-## Animation du player
+# Animation du player
 
 Le personnage et son animation Frame-by-Frame repose sur l'utilisation d'un Flipbook permettant ainsi de switcher les différentes frames rapidement durant le jeu. 
 
