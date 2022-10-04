@@ -3,7 +3,7 @@
 ![Pres Nina Yuri Portefolio](https://user-images.githubusercontent.com/114059469/191930265-32b12a1c-e7ff-4f4b-8aab-13ac1c99aadc.png)
 
 
-# Une courte présentation
+## Une courte présentation
 
 Bienvenue sur le Wiki de Nina & Yuri.
 
@@ -17,7 +17,8 @@ EDIT du 29/09/22 : Le projet à reçus le tremplin du concours de la Gamecup et 
 
 
 ***
-
+## Mécanique de base
+# Changement de caméra
 
 Pour introduire le travail sur le projet, la première problématique c'est posé sur le changement de caméra entre les 2 modes d'affichage. 
 Ex ci-dessous :
@@ -27,7 +28,11 @@ En 2D
 En 3D
 ![ny_3D](https://user-images.githubusercontent.com/114059469/191619643-f8f51dac-5199-43ea-98ce-a3b8efb9b7b0.png)
 
-Pour ce faire, le programme ce contente de vérifier la rotation du player pour savoir si celui-ci est dans l'angle 2D ou non. 
+Pour ce faire, le programme vérifie lorsque il y a une rotation si le player rentre dans un angle de 10° correspondant à un angle de vue en 2 dimensions. Lorsque cette condition est vrai un changement de caméra entre celle attaché au player et celle fixe en vue orthographique est opéré. 
+
+# Changement des Hitbox
+
+Lorsque la condition "Personnage en 2D" est vrai, un changement sur les hitbox est différentes plateforme est opéré, celles-ci vois la valeur Box Extent augmenté de manière drastique afin de permettre au personnage de ce mouvoir dessus même si la plateforme en question n'es pas sur le même plan que le joueur. 
 
 ## Animation du player
 
@@ -38,8 +43,7 @@ Voici un exemple du fonctionnement des changements de frames dans le jeu :
 
 ![ezgif-1-343b3dc1e6](https://user-images.githubusercontent.com/114059469/193783795-0cf2ac5d-b971-4870-8f2f-54cfd2a22a12.gif)
 
-Et la traduction au niveau des blueprint :
+Et la traduction au niveau des blueprints :
 ![ScreeBP](https://user-images.githubusercontent.com/114059469/193783831-9f377285-856c-48c7-805f-4895b39295fd.png)
-
 
 ![Nina-yurt-logo](https://user-images.githubusercontent.com/114059469/191770502-a639f804-4dfb-44e5-ad64-76481762e678.png)
